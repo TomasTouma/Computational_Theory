@@ -50,6 +50,10 @@ uv venv
 uv pip install -r requirements.txt
 uv run jupyter notebook problems.ipynb
 ```
+## Use of AI Agent
+
+I used Claude (Anthropic) as my AI agent throughout this assessment to assist with explaining 
+concepts, and draft some code and Markdown cells.
 
 ## Author
 
