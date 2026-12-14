@@ -1,9 +1,6 @@
-# Interactive Python shell.
-ipython
+# Packages needed to run problems.ipynb
 # Jupyter notebook/lab support.
 ipykernel
-# Jupyter lab.
-jupyterlab
 # Jupyter notebook.
 notebook
 # Numerical arrays.
